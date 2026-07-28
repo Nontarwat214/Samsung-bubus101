@@ -1,0 +1,6 @@
+{
+  "name": "Samsung Galaxy S24 Ultra",
+  "description": "Sleek, futuristic marketing landing page for Samsung Galaxy S24 Ultra featuring Galaxy AI, Titanium Armor, S Pen, and 200MP Camera System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
